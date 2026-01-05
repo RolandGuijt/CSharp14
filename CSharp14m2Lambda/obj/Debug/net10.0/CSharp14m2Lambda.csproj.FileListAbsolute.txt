@@ -1,0 +1,14 @@
+C:\Users\rolan\source\repos\CSharp14\CSharp14m2Lambda\bin\Debug\net10.0\CSharp14m2Lambda.exe
+C:\Users\rolan\source\repos\CSharp14\CSharp14m2Lambda\bin\Debug\net10.0\CSharp14m2Lambda.deps.json
+C:\Users\rolan\source\repos\CSharp14\CSharp14m2Lambda\bin\Debug\net10.0\CSharp14m2Lambda.runtimeconfig.json
+C:\Users\rolan\source\repos\CSharp14\CSharp14m2Lambda\bin\Debug\net10.0\CSharp14m2Lambda.dll
+C:\Users\rolan\source\repos\CSharp14\CSharp14m2Lambda\bin\Debug\net10.0\CSharp14m2Lambda.pdb
+C:\Users\rolan\source\repos\CSharp14\CSharp14m2Lambda\obj\Debug\net10.0\CSharp14m2Lambda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rolan\source\repos\CSharp14\CSharp14m2Lambda\obj\Debug\net10.0\CSharp14m2Lambda.AssemblyInfoInputs.cache
+C:\Users\rolan\source\repos\CSharp14\CSharp14m2Lambda\obj\Debug\net10.0\CSharp14m2Lambda.AssemblyInfo.cs
+C:\Users\rolan\source\repos\CSharp14\CSharp14m2Lambda\obj\Debug\net10.0\CSharp14m2Lambda.csproj.CoreCompileInputs.cache
+C:\Users\rolan\source\repos\CSharp14\CSharp14m2Lambda\obj\Debug\net10.0\CSharp14m2Lambda.dll
+C:\Users\rolan\source\repos\CSharp14\CSharp14m2Lambda\obj\Debug\net10.0\refint\CSharp14m2Lambda.dll
+C:\Users\rolan\source\repos\CSharp14\CSharp14m2Lambda\obj\Debug\net10.0\CSharp14m2Lambda.pdb
+C:\Users\rolan\source\repos\CSharp14\CSharp14m2Lambda\obj\Debug\net10.0\CSharp14m2Lambda.genruntimeconfig.cache
+C:\Users\rolan\source\repos\CSharp14\CSharp14m2Lambda\obj\Debug\net10.0\ref\CSharp14m2Lambda.dll
